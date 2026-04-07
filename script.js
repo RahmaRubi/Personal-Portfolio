@@ -41,12 +41,11 @@ const DEFAULT_DATA = {
   greeting: "Hi, I'm",
   roles: [
     'Backend Developer',
-    'Systems Programmer',
     'API Architect',
-    'ALX SE Graduate',
-    'Open Source Builder'
+    'ALX SE Graduate'
+   
   ],
-  bio: 'ALX-trained backend developer and Fayoum University student passionate about building robust systems, clean APIs, and elegant low-level code.',
+  bio: '',
   photo:    '',                                  // base64 or URL — set via editor
   github:   'https://github.com/RahmaRubi',
   linkedin: 'https://linkedin.com/in/rahmarubi',
@@ -57,18 +56,19 @@ const DEFAULT_DATA = {
     whoami:   'rahma_rubi',
     skills1:  'Python · C · Flask · REST APIs',
     skills2:  'SQL · Shell · JavaScript · DevOps',
+    skills3: 'ALX SWE Intern. NTI MEAN Stack Intern. DEPI DA Intern',
     status:   'Open to opportunities ✓'
   },
   about: {
     paragraphs: [
-      "I'm a backend developer who started my journey at Fayoum University and leveled up through the rigorous ALX Software Engineering Program — building everything from custom Unix shells in C to production-ready REST APIs in Python.",
-      "I love the intersection of low-level systems and high-level design: understanding why things work, not just how. Whether it's implementing a search engine from scratch or engineering a RESTful AirBnB-like platform, I write code that is efficient, maintainable, and purposeful.",
-      'When I\'m not coding, I\'m deepening my understanding of algorithms, data structures, and DevOps practices to become a more complete engineer.'
+      `I’m a backend developer passionate about building scalable systems and turning ideas into reliable, real-world applications. With experience in Flask, Django, and Node.js, I focus on creating clean architectures, efficient APIs, and well-structured data solutions.
+        My journey in tech is driven by persistence and a constant desire to improve. I actively explore different technologies—from data analysis to the MEAN stack—to deepen my understanding and expand my capabilities. I’m always looking for opportunities to build impactful solutions, take on new challenges, and grow as an engineer.`
+
     ],
     stats: [
       { number: '18+', label: 'Public Repositories' },
       { number: '4',   label: 'Languages' },
-      { number: '3+',  label: 'Full Projects' },
+      { number: '6+',  label: 'Full Projects' },
       { number: '2+',  label: 'Years Coding' }
     ]
   },
@@ -131,7 +131,7 @@ function loadData() {
 
     // Top-level scalar fields: saved wins (preserves user edits)
     // but if saved still holds the OLD placeholder email, upgrade it
-    const OLD_EMAIL = 'rahma@example.com';
+    const OLD_EMAIL = 'rahmaelroby47@example.com';
     const merged = Object.assign(base, saved);
     if (merged.email === OLD_EMAIL) merged.email = DEFAULT_DATA.email;
 
