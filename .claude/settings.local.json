@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(wc -l \"C:/4th Year/Portfolio/\"*.html \"C:/4th Year/Portfolio/\"*.css \"C:/4th Year/Portfolio/\"*.js)",
+      "Bash(node:*)"
+    ]
+  }
+}
