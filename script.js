@@ -101,7 +101,15 @@ const DEFAULT_DATA = {
       link: 'https://github.com/RahmaRubi/printf', liveLink: '', featured: false },
     { icon: '📦', title: 'ProjexTracker',
       desc: 'A project tracking tool — currently in early development. Designed to manage and visualize project progress with a clean, developer-focused interface.',
-      tags: ['In Progress'], link: 'https://github.com/RahmaRubi/ProjexTracker', liveLink: '', featured: false }
+      tags: ['In Progress'], link: 'https://github.com/RahmaRubi/ProjexTracker', liveLink: '', featured: false },
+    { icon: '🛒', title: 'E-Commerce Platform',
+      desc: 'A full-featured online shopping platform with product listings, a dynamic cart, user authentication, and order management. Built with a clean, responsive UI and a robust backend handling inventory, checkout flow, and secure user sessions.',
+      tags: ['Full Stack', 'REST API', 'Authentication', 'CRUD'],
+      link: '', liveLink: '', featured: false },
+    { icon: '🧠', title: 'Quiz Platform',
+      desc: 'An interactive quiz application where users can attempt timed quizzes across multiple categories, track their scores, and view instant feedback on answers. Features an admin panel for creating and managing question banks with support for multiple choice and true/false formats.',
+      tags: ['Full Stack', 'Authentication', 'CRUD', 'Real-time'],
+      link: '', liveLink: '', featured: false }
   ],
   contact: {
     text: "I'm currently open to backend engineering opportunities, internships, and interesting collaborations. Whether you have a project in mind or just want to say hi — my inbox is always open."
@@ -202,8 +210,9 @@ function renderAll(d) {
         <p><span class="prompt">$</span> <span class="cmd">cat frameworks.txt</span></p>
         <p class="output">${esc(t.skills1)}</p>
         <p><span class="prompt">$</span> <span class="cmd">cat database.txt</span></p>
-
         <p class="output">${esc(t.skills2)}</p>
+        <p><span class="prompt">$</span> <span class="cmd">cat experience.txt</span></p>
+        <p class="output">${esc(t.skills3)}</p>
         <p><span class="prompt">$</span> <span class="cmd">echo $STATUS</span></p>
         <p class="output green-text">${esc(t.status)}</p>
         <p><span class="prompt blink">$</span></p>
@@ -483,6 +492,10 @@ function buildEditor(initialData) {
       <div class="ep-group">
         <label class="ep-label">Skills line 2</label>
         <input class="ep-input" data-path="terminal.skills2" value="${esc(ed.terminal.skills2)}" placeholder="Docker · AWS · Postgres">
+      </div>
+      <div class="ep-group">
+        <label class="ep-label">Skills line 3</label>
+        <input class="ep-input" data-path="terminal.skills3" value="${esc(ed.terminal.skills2)}" placeholder="Docker · AWS · Postgres">
       </div>
       <div class="ep-group">
         <label class="ep-label">Status message</label>
