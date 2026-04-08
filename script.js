@@ -38,14 +38,15 @@ const SVG = {
 const DEFAULT_DATA = {
   logo:     '<RR />',
   name:     'Rahma Rubi',
-  greeting: "Hi, I'm",
+  greeting: "",
   roles: [
     'Backend Developer',
     'API Architect',
-    'ALX SE Graduate'
+    'ALX SE Graduate',
+
    
   ],
-  bio: '',
+  bio: 'ALX-trained backend developer passionate about building robust systems, clean APIs, and elegant documented tested code.',
   photo:    '',                                  // base64 or URL — set via editor
   github:   'https://github.com/RahmaRubi',
   linkedin: 'https://linkedin.com/in/rahmarubi',
@@ -54,15 +55,15 @@ const DEFAULT_DATA = {
   terminal: {
     username: 'rahma@dev:~',
     whoami:   'rahma_rubi',
-    skills1:  'Python · C · Flask · REST APIs',
-    skills2:  'SQL · Shell · JavaScript · DevOps',
+    skills1:  'Node.js. Express. Django. Flask',
+    skills2:  'SQL · Mongo',
     skills3: 'ALX SWE Intern. NTI MEAN Stack Intern. DEPI DA Intern',
     status:   'Open to opportunities ✓'
   },
   about: {
     paragraphs: [
-      `I’m a backend developer passionate about building scalable systems and turning ideas into reliable, real-world applications. With experience in Flask, Django, and Node.js, I focus on creating clean architectures, efficient APIs, and well-structured data solutions.
-        My journey in tech is driven by persistence and a constant desire to improve. I actively explore different technologies—from data analysis to the MEAN stack—to deepen my understanding and expand my capabilities. I’m always looking for opportunities to build impactful solutions, take on new challenges, and grow as an engineer.`
+      `I’m a backend developer passionate about building scalable systems and turning ideas into reliable, real-world applications. With experience in Flask, Django, and Node.js, I focus on creating clean architectures, efficient APIs, and well-structured data solutions.`,
+        `My journey in tech is driven by persistence and a constant desire to improve. I actively explore different technologies—from data analysis to the MEAN stack—to deepen my understanding and expand my capabilities. I’m always looking for opportunities to build impactful solutions, take on new challenges, and grow as an engineer.`
 
     ],
     stats: [
@@ -74,7 +75,7 @@ const DEFAULT_DATA = {
   },
   skills: [
     { category: 'Languages',        tags: ['Python', 'C', 'C++', 'JavaScript', 'Shell / Bash'] },
-    { category: 'Backend & APIs',   tags: ['Flask', 'REST API Design', 'SQLite', 'JSON Serialization', 'Web Scraping'] },
+    { category: 'Backend & APIs',   tags: ['Node.js', 'Django', 'MongoDB', 'Mysql', 'REST API Design',  'Web Scraping'] },
     { category: 'Systems & DevOps', tags: ['Linux / Unix', 'System Engineering', 'DevOps Practices', 'Git & GitHub', 'Command-Line Tools'] },
     { category: 'CS Fundamentals',  tags: ['Data Structures', 'Algorithms', 'OOP', 'Unit Testing', 'Memory Management'] }
   ],
@@ -487,7 +488,7 @@ function buildEditor(initialData) {
       </div>
       <div class="ep-group">
         <label class="ep-label">Skills line 1</label>
-        <input class="ep-input" data-path="terminal.skills1" value="${esc(ed.terminal.skills1)}" placeholder="Python · JavaScript · Go">
+        <input class="ep-input" data-path="terminal.skills1" value="${esc(ed.terminal.skills1)}" placeholder="Node.js. Express. Django. Flask">
       </div>
       <div class="ep-group">
         <label class="ep-label">Skills line 2</label>
